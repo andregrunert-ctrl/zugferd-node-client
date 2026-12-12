@@ -157,6 +157,10 @@ const client = new ZugferdClient({
 * **[XRechnung REST API Guide](https://e-rechnung-cloud.de/wissen/xrechnung-rest-api):** B2G-konforme CII-XML-Rechnungen automatisiert generieren.
 * **[Interaktive API-Dokumentation (Swagger)](https://e-rechnung-cloud.de/docs):** Alle Endpunkte, Schemata & OpenAPI 3.1 Spezifikation.
 
+### 🛠️ Keine Zeit für eigenes Mapping? Schlüsselfertige Einrichtung zum Festpreis
+
+Wir richten die ZUGFeRD- & XRechnung-Anbindung (EN 16931) für deinen Shop, dein ERP oder deinen Make-/n8n-Workflow schlüsselfertig ein – inklusive 3 validierter Musterrechnungen und 100 Dokumenten Startguthaben (Paket A ab 590 € / Paket B ab 1.190 €). **0 € Anzahlung:** Du zahlst erst, nachdem du deine fertige Ergebnis-Vorschau geprüft hast. Buchungsstart ab 01.01.2027 – [jetzt unverbindlich Januar-Slot vormerken](https://e-rechnung-cloud.de/#integrations-packages).
+
 ---
 
 ## 🛡️ Rechtlicher Hinweis (§ 23 MarkenG)
