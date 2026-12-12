@@ -138,13 +138,24 @@ console.log(result.check);    // 06
 
 ## 🔑 Eigener API-Key & Produktion (Sofort-Upgrade ohne Abo)
 
-Für produktive Rechnungen **ohne Test-Wasserzeichen** und mit vollem Rate-Limit (`100 Req/Min`) holst du dir deinen persönlichen API-Key (z. B. **100 Rechnungen für 10 € Prepaid – kein Abo!**) direkt unter [**https://e-rechnung-cloud.de/#pricing**](https://e-rechnung-cloud.de/#pricing):
+Für produktive Rechnungen **ohne Test-Wasserzeichen** und mit vollem Rate-Limit (`100 Req/Min`) holst du dir deinen persönlichen API-Key (z. B. **100 Rechnungen für 10 € Prepaid – kein Abo!**) direkt unter [e-rechnung-cloud.de/#pricing](https://e-rechnung-cloud.de/#pricing):
 
 ```typescript
 const client = new ZugferdClient({
   apiKey: process.env.ZUGFERD_API_KEY // zg_live_...
 });
 ```
+
+---
+
+## 🔗 Live Tools & Integration Guides
+
+* **[Kostenloser EN 16931 & ZUGFeRD Online-Validator](https://e-rechnung-cloud.de/validator):** PDF/A-3 & XML sofort im Browser prüfen (ohne Registrierung).
+* **[Leitweg-ID Prüfer & Generator](https://e-rechnung-cloud.de/leitweg-id):** ISO 7064 MOD 97-10 Prüfziffer berechnen & Bundesland erkennen.
+* **[Wissens-Hub & Praxis-Guides](https://e-rechnung-cloud.de/wissen):** Fehlercodes, Business Terms & Integrationen im Überblick.
+* **[DATEV E-Rechnung & ZUGFeRD API Guide](https://e-rechnung-cloud.de/wissen/datev-e-rechnung-zugferd-api):** Belege nahtlos für Steuerberater & DATEV-Workflows erzeugen.
+* **[XRechnung REST API Guide](https://e-rechnung-cloud.de/wissen/xrechnung-rest-api):** B2G-konforme CII-XML-Rechnungen automatisiert generieren.
+* **[Interaktive API-Dokumentation (Swagger)](https://e-rechnung-cloud.de/docs):** Alle Endpunkte, Schemata & OpenAPI 3.1 Spezifikation.
 
 ---
 
