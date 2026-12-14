@@ -161,6 +161,8 @@ const client = new ZugferdClient({
 
 Wir richten die ZUGFeRD- & XRechnung-Anbindung (EN 16931) für deinen Shop, dein ERP oder deinen Make-/n8n-Workflow schlüsselfertig ein – inklusive 3 validierter Musterrechnungen und 100 Dokumenten Startguthaben (Paket A ab 590 € / Paket B ab 1.190 €). **0 € Anzahlung:** Du zahlst erst, nachdem du deine fertige Ergebnis-Vorschau geprüft hast. Buchungsstart ab 01.01.2027 – [jetzt unverbindlich Januar-Slot vormerken](https://e-rechnung-cloud.de/#integrations-packages).
 
+> 💡 **Nur einzelne Rechnungen ohne eigenen Code konvertieren oder prüfen?** [Direkt-Service auf Fiverr beauftragen →](https://www.fiverr.com/andre_grunert/convert-and-validate-pdf-invoices-into-german-zugferd-and-xrechnung)
+
 ---
 
 ## 🛡️ Rechtlicher Hinweis (§ 23 MarkenG)
