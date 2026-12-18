@@ -156,6 +156,7 @@ const client = new ZugferdClient({
 * **[DATEV E-Rechnung & ZUGFeRD API Guide](https://e-rechnung-cloud.de/wissen/datev-e-rechnung-zugferd-api):** Belege nahtlos für Steuerberater & DATEV-Workflows erzeugen.
 * **[XRechnung REST API Guide](https://e-rechnung-cloud.de/wissen/xrechnung-rest-api):** B2G-konforme CII-XML-Rechnungen automatisiert generieren.
 * **[Interaktive API-Dokumentation (Swagger)](https://e-rechnung-cloud.de/docs):** Alle Endpunkte, Schemata & OpenAPI 3.1 Spezifikation.
+* **[Offizielle Make.com App „E-Rechnung Cloud (ZUGFeRD & XRechnung)“](https://www.make.com/integrations):** Von Make verifizierte App in allen Zonen (*Create a ZUGFeRD invoice*, *Validate an e-invoice*, *Make an API call*) – [Make.com Anleitung](https://e-rechnung-cloud.de/tutorials/make-zugferd).
 
 ### 🛠️ Keine Zeit für eigenes Mapping? Schlüsselfertige Einrichtung zum Festpreis
 
