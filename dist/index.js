@@ -39,7 +39,7 @@ class ZugferdClient {
             (globalThis.process.env.ZUGFERD_INTERNAL_CI === "1" ||
                 globalThis.process.env.ZUGFERD_INTERNAL_CI === "true");
         if (this.isTestMode && !options.suppressTestWarning && !isInternalCi && typeof console !== "undefined") {
-            console.warn(`[zugferd-client] Limit reached / Free Tier. Get your production API Key at: https://e-rechnung-cloud.de (Test-Wasserzeichen & 5 Req/Min aktiv)`);
+            console.warn(`[zugferd-client] Test-Modus aktiv (Wasserzeichen/TEST-XML & 5 Req/Min). 100 Live-Rechnungen fuer 10 EUR (Prepaid, kein Abo) direkt freischalten: https://e-rechnung-cloud.de/v1/invoice/billing/checkout-redirect/ondemand?utm_source=node_sdk | Alle Tarife: https://e-rechnung-cloud.de/#pricing`);
         }
     }
     getHeaders(contentType) {
@@ -59,7 +59,7 @@ class ZugferdClient {
     }
     buildHttpError(action, status, errorText) {
         const upgradeHint = status === 401 || status === 402 || status === 429
-            ? ` -> Limit reached / Free Tier. Get your production API Key at: https://e-rechnung-cloud.de`
+            ? ` -> 100 Live-Rechnungen fuer 10 EUR (Prepaid, kein Abo): https://e-rechnung-cloud.de/v1/invoice/billing/checkout-redirect/ondemand?utm_source=node_sdk | Tarife: https://e-rechnung-cloud.de/#pricing`
             : "";
         return new Error(`Fehler bei ${action} (${status}): ${errorText}${upgradeHint}`);
     }
