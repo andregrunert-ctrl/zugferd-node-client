@@ -117,7 +117,7 @@ export class ZugferdClient {
 
   private getHeaders(contentType?: string): Record<string, string> {
     const headers: Record<string, string> = {
-      "User-Agent": "zugferd-client-node/0.1.4",
+      "User-Agent": "zugferd-client-node/0.1.5",
       "X-API-Key": this.apiKey,
       ...this.headers
     };

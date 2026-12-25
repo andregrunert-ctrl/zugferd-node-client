@@ -44,7 +44,7 @@ class ZugferdClient {
     }
     getHeaders(contentType) {
         const headers = {
-            "User-Agent": "zugferd-client-node/0.1.4",
+            "User-Agent": "zugferd-client-node/0.1.5",
             "X-API-Key": this.apiKey,
             ...this.headers
         };
